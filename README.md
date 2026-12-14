@@ -21,7 +21,7 @@ Everything below was taken from the Instagram profile and public business listin
 | Maps pin | Google Maps place (linked from Instagram bio) | Instagram bio |
 | Address | Sy. No. 74, Mantapa Village, Ragihalli Gate, Jigani Main Road, Bengaluru, Karnataka 560105 | TradeIndia company profile |
 | Business type | Supplier / trading company — granite, all kinds of marble, imported and Indian marble | TradeIndia company profile |
-| Phone / WhatsApp | **+91 99999 99999 — PLACEHOLDER** | not public in the bio |
+| Phone / WhatsApp | +91 72040 10151 | given by the business owner |
 
 ### Followers seen while building this
 
