@@ -43,10 +43,20 @@ The public profile page showed two different follower counts on different days (
 - **Contact section**: phone, yard address, Google Maps link, Instagram and Facebook, plus an enquiry form that also composes a WhatsApp message.
 - SEO: title, description, Open Graph tags and `HomeAndConstructionBusiness` JSON-LD structured data.
 
+## Instagram media (Our Work gallery)
+
+The **Our Work** section shows 39 posts from [@diamondgranites](https://www.instagram.com/diamondgranites/) — 25 reels, 12 photos and 2 carousels — each linking to its original post. All images are in `media/`, named by the post's shortcode (e.g. `media/DgrSxy7mARB.jpg`). The caption shown on hover is the opening of the post's real caption.
+
+**How the images were obtained:** the browser session signed in to Instagram downloaded each post's own image at 1080px through Instagram's `/p/<shortcode>/media/?size=l` route. Instagram's direct CDN URLs are signed and expire, so they are not used in the site.
+
+**Videos:** the reels' `.mp4` files are not exposed by Instagram's pages any more, so the gallery shows each reel's own poster frame (its cover image) with a Reel badge, and clicking it opens the reel on Instagram. To embed playable video instead, download the reels and put the files in `media/` — the gallery tiles can then use a `<video>` element.
+
+**Not covered:** the account has 46 posts; 39 were reachable through the grid (Instagram stopped loading further back). The remaining ~7 older posts can be added the same way from their links.
+
 ## Things to update before publishing
 
 1. **Phone number** — replace the placeholder `919999999999` (and the displayed `+91 99999 99999`) in `index.html` with the real business number. It appears in `const PHONE` in the script and in the `tel:` / `wa.me` links.
-2. **Photos** — swap the Wikimedia Commons reference images for the business's own slab and showroom photos. Keep the disclosure line at the bottom accurate if you do.
+2. **Photos** — the Our Work gallery already uses the business's own Instagram photos; the product catalogue still uses Wikimedia Commons reference images. Swap those for own slab photos when available, and keep the disclosure line at the bottom accurate.
 3. **Business facts** — founding year, opening hours, GST/legal entity name and email, if you want them shown.
 4. **Product list** — the 11 categories are generic stone families, not a verified inventory; adjust to what the yard actually stocks.
 
